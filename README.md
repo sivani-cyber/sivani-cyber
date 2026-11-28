@@ -1,29 +1,29 @@
 
-# Hi, I'm Sivani 👋
+# Hi, I'm Sivani 
 
 ### AI & Data Science Student | Aspiring Software Developer
 
-🎓 First Year AI & Data Science Student
+First Year AI & Data Science Student
 
-💻 Passionate about technology and coding.
+ Passionate about technology and coding.
 
-🌱 Currently Learning:
+ Currently Learning:
 - Java
 - Python
 - C Programming
 - Web Development
 
-🚀 Areas of Interest:
+Areas of Interest:
 - Artificial Intelligence
 - Machine Learning
 - Software Development
 
-### My Goal
+ My Goal
 To build innovative projects and develop
 real-world technical skills.
 
-### Technologies
+ Technologies
 Java | Python | C | HTML | CSS
 
-### Connect With Me
+ Connect With Me
 GitHub: sivani-cyber
