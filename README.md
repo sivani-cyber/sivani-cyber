@@ -17,9 +17,8 @@ Technical Interests
 - Data Science
 - Software Development
 
-Connect With Me
 
-- LinkedIn: []
+- LinkedIn:  https://www.linkedin.com/in/sivani-pandian-p-891b22416?utm_source=share_via&utm_content=profile&utm_medium=member_android
 - Email: [psivani450@gmail.com]
 
 "Learning, Building, and Growing Every Day."
