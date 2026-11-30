@@ -71,9 +71,6 @@ Technologies: AI | Voice Agents | Healthcare Technology
 
 Note: Medi AI is an assistance project, not a replacement for professional medical diagnosis.
 
-🔗 Project Repository: [Add your Medi AI GitHub project link here]
-
----
 
 📊 GitHub Statistics
 
